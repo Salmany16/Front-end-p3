@@ -1,0 +1,25 @@
+{
+  "name": "front-end-p3",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/MBOU-ICT-Academie/fe-opdrachten-p3-Salmany16#readme",
+  "bugs": {
+    "url": "https://github.com/MBOU-ICT-Academie/fe-opdrachten-p3-Salmany16/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MBOU-ICT-Academie/fe-opdrachten-p3-Salmany16.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+  "sass": "sass -w scss/main.scss:css/style.css --style=compressed",
+    "minify": "sass -w --style=compressed scss:css"
+  },
+  "devDependencies": {
+    "sass": "^1.97.3"
+  }
+}
