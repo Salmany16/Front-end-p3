@@ -1,0 +1,22 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #1a1a1a;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+#graph-container {
+    width: 800px;
+    max-width: 95vw;
+    min-height: 600px;
+    background-color: #2a2a2a;
+    border-radius: 8px;
+    padding: 20px;
+}

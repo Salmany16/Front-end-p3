@@ -1,0 +1,32 @@
+html {
+  font-size: 20px;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #0f3b0f, #0a5c0a);
+}
+
+div#counter {
+  padding: 1rem;
+  background-color: #333;
+  color: #fff;
+  font-family: "Courier new", monospace;
+}
+
+button {
+  padding: 1rem;
+  border: none;
+  cursor: pointer;
+}
+
+button.subtract {
+  background-color: #f00;
+}
+
+button.add {
+  background-color: #0f0;
+}
